@@ -4,6 +4,29 @@ A Python + Playwright web-scraping pipeline that collects product information fr
 
 ---
 
+## 🆕 Version 2.0 - Batch Processing & Pause/Resume
+
+### New Features ✨
+
+- **Headless Mode by Default** - Runs without GUI window
+- **Automatic URL Tracking** - Tracks successfully scraped vs failed URLs
+- **Batch Processing** - Pause and resume scraping anytime
+- **Resume Failed URLs** - Automatically re-scrape only failed URLs
+- **Configurable Batches** - Customize batch size for stability
+
+### Quick Start
+```bash
+# Normal scraping (auto-tracks URLs)
+python main.py --products
+
+# Resume failed URLs
+python main.py --resume-failed --batch-size 20
+```
+
+📖 **Full documentation**: See [QUICK_START.md](QUICK_START.md), [BATCH_PROCESSING.md](BATCH_PROCESSING.md)
+
+---
+
 ## Project Structure
 
 ```

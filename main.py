@@ -2,10 +2,12 @@
 # Main Entry Point
 # ============================================================
 # How to run:
-#   python main.py                 ← both phases (products + reviews)
-#   python main.py --products      ← scrape products only
-#   python main.py --reviews       ← scrape reviews only (reads products CSV)
-#   python main.py --headless
+#   python main.py                              ← both phases (products + reviews)
+#   python main.py --products                   ← scrape products only
+#   python main.py --reviews                    ← scrape reviews only (reads products CSV)
+#   python main.py --headless                   ← run in headless mode
+#   python main.py --resume-failed              ← re-scrape only failed URLs
+#   python main.py --batch-size 20              ← customize batch size (default: 10)
 #
 # This file:
 #   1. Parses CLI arguments (optional overrides)
@@ -98,6 +100,18 @@ def parse_args() -> argparse.Namespace:
         default=False,
         help="Run review scraping phase only (reads from products CSV)",
     )
+    parser.add_argument(
+        "--resume-failed",
+        action="store_true",
+        default=False,
+        help="Resume scraping only failed URLs from a previous run",
+    )
+    parser.add_argument(
+        "--batch-size",
+        type=int,
+        default=10,
+        help="Number of products per batch for pause/resume (default: 10)",
+    )
 
     return parser.parse_args()
 
@@ -142,6 +156,28 @@ async def async_main() -> None:
     logger.info("  Max pages/cat : %s", settings.max_pages_per_category or "all")
     logger.info("  Max prods/cat : %s", settings.max_products_per_category or "all")
     logger.info("  Output dir    : %s", settings.data_dir)
+    logger.info("  Batch size    : %d", args.batch_size)
+
+    # Update settings with batch size
+    settings.batch_size = args.batch_size
+
+    # --- Handle resume-failed mode ---
+    if args.resume_failed:
+        logger.info("=" * 60)
+        logger.info("Mode: RESUME FAILED URLS")
+        logger.info("=" * 60)
+        from scraper.batch_processor import BatchProcessor
+        
+        batch_processor = BatchProcessor(settings)
+        for category in settings.categories:
+            resume_results = await batch_processor.process_failed_urls(category)
+            logger.info(
+                "Resume results for %s: %d successful, %d still failed",
+                category,
+                resume_results.get('successful', 0),
+                resume_results.get('failed', 0),
+            )
+        return
 
     # --- Determine which phases to run ---
     # If neither flag is set, run both phases

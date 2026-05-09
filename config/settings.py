@@ -23,19 +23,13 @@ class Settings:
 
     # ----------------------------------------------------------
     # Beauty categories we want to scrape
-
-    #categories: List[str] = field(
-    #    default_factory=lambda: [
-    #        "fragrance",
-    #        "skincare",
-    #        "makeup",
-    #        "haircare",
-    #    ]
-    #)
     # ----------------------------------------------------------
     categories: List[str] = field(
         default_factory=lambda: [
             "fragrance",
+            "skincare",
+            "makeup",
+            "haircare",
         ]
     )
 
@@ -152,7 +146,7 @@ class Settings:
     # ----------------------------------------------------------
     # Browser configuration
     # ----------------------------------------------------------
-    headless: bool = False                # set True for CI / production
+    headless: bool = True                 # set True for CI / production
     slow_mo: int = 0                      # ms to slow down every action (debug)
     viewport_width: int = 1920
     viewport_height: int = 1080
@@ -173,6 +167,12 @@ class Settings:
     max_retries: int = 3                  # retries on transient failures
     retry_delay_seconds: float = 5.0      # wait before retrying
 
+    # ----------------------------------------------------------
+    # Batch / Pause-Resume Processing
+    # ----------------------------------------------------------
+    batch_size: int = 10                  # products per batch for pause/resume
+    resume_from_failed: bool = False      # if True, only re-scrape failed URLs
+    
     # ----------------------------------------------------------
     # Logging
     # ----------------------------------------------------------

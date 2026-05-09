@@ -6450,3 +6450,1248 @@
 2026-02-25 23:00:15 | ERROR    | asyncio                   | Future exception was never retrieved
 future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
 playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-05-09 04:12:17 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 16:39:29 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 16:40:04 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 16:40:07 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 16:42:10 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 16:42:10 | INFO     | scraper.pipeline          | Starting Macy's Beauty Scraping Pipeline
+2026-05-09 16:42:10 | INFO     | scraper.pipeline          | Categories : ['fragrance']
+2026-05-09 16:42:10 | INFO     | scraper.pipeline          | Parallelism: 1 categories × 2 pages (concurrent tabs)
+2026-05-09 16:42:10 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 16:42:10 | INFO     | scraper.browser           | Launching Playwright browser (stealth mode) …
+2026-05-09 16:42:10 | ERROR    | asyncio                   | Task exception was never retrieved
+future: <Task finished name='Task-115' coro=<Connection.run() done, defined at C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 16:42:10 | ERROR    | api.routes.scraper        | Scraping error: 
+2026-05-09 16:42:27 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 16:42:27 | INFO     | scraper.pipeline          | Starting Macy's Beauty Scraping Pipeline
+2026-05-09 16:42:27 | INFO     | scraper.pipeline          | Categories : ['skincare']
+2026-05-09 16:42:27 | INFO     | scraper.pipeline          | Parallelism: 1 categories × 2 pages (concurrent tabs)
+2026-05-09 16:42:27 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 16:42:27 | INFO     | scraper.browser           | Launching Playwright browser (stealth mode) …
+2026-05-09 16:42:27 | ERROR    | asyncio                   | Task exception was never retrieved
+future: <Task finished name='Task-118' coro=<Connection.run() done, defined at C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 16:42:27 | ERROR    | api.routes.scraper        | Scraping error: 
+2026-05-09 16:44:14 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 16:44:14 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 16:45:52 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 16:45:52 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 16:47:12 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 16:47:12 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 16:47:12 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 16:47:15 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 16:47:20 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 16:47:20 | INFO     | scraper.pipeline          | Starting Macy's Beauty Scraping Pipeline
+2026-05-09 16:47:20 | INFO     | scraper.pipeline          | Categories : ['skincare']
+2026-05-09 16:47:20 | INFO     | scraper.pipeline          | Parallelism: 1 categories × 2 pages (concurrent tabs)
+2026-05-09 16:47:20 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 16:47:20 | INFO     | scraper.browser           | Launching Playwright browser (stealth mode) …
+2026-05-09 16:47:20 | ERROR    | asyncio                   | Task exception was never retrieved
+future: <Task finished name='Task-145' coro=<Connection.run() done, defined at C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 16:47:20 | ERROR    | api.routes.scraper        | Scraping error: 
+2026-05-09 16:49:06 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 16:49:06 | INFO     | scraper.pipeline          | Starting Macy's Beauty Scraping Pipeline
+2026-05-09 16:49:06 | INFO     | scraper.pipeline          | Categories : ['skincare']
+2026-05-09 16:49:06 | INFO     | scraper.pipeline          | Parallelism: 1 categories × 2 pages (concurrent tabs)
+2026-05-09 16:49:06 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 16:49:06 | INFO     | scraper.browser           | Launching Playwright browser (stealth mode) …
+2026-05-09 16:49:06 | ERROR    | asyncio                   | Task exception was never retrieved
+future: <Task finished name='Task-148' coro=<Connection.run() done, defined at C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 16:49:06 | ERROR    | api.routes.scraper        | Scraping error: 
+2026-05-09 16:51:09 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 16:51:09 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 16:51:09 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 16:59:02 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 16:59:18 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 16:59:21 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 17:00:58 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 17:00:58 | INFO     | scraper.pipeline          | Starting Macy's Beauty Scraping Pipeline
+2026-05-09 17:00:58 | INFO     | scraper.pipeline          | Categories : ['skincare']
+2026-05-09 17:00:58 | INFO     | scraper.pipeline          | Parallelism: 1 categories × 2 pages (concurrent tabs)
+2026-05-09 17:00:58 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 17:00:58 | INFO     | scraper.browser           | Launching Playwright browser (stealth mode) …
+2026-05-09 17:00:58 | ERROR    | asyncio                   | Task exception was never retrieved
+future: <Task finished name='Task-23' coro=<Connection.run() done, defined at C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 17:00:58 | ERROR    | api.routes.scraper        | Scraping error: 
+2026-05-09 17:12:22 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 17:12:22 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 17:12:26 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 17:12:30 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 17:13:28 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 17:13:28 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 17:13:33 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 17:13:37 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 17:26:36 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 17:26:36 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 19:54:15 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 20:37:49 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 20:39:17 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 20:39:17 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 20:39:17 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 20:39:17 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 20:39:18 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 20:39:19 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 20:39:19 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 20:39:22 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 20:40:46 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 20:41:01 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 20:41:01 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 20:41:49 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 20:41:52 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 20:42:42 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 20:42:42 | INFO     | scraper.pipeline          | Starting Macy's Beauty Scraping Pipeline
+2026-05-09 20:42:42 | INFO     | scraper.pipeline          | Categories : ['makeup']
+2026-05-09 20:42:42 | INFO     | scraper.pipeline          | Parallelism: 1 categories × 2 pages (concurrent tabs)
+2026-05-09 20:42:42 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 20:42:42 | INFO     | scraper.browser           | Launching Playwright browser (stealth mode) …
+2026-05-09 20:42:42 | ERROR    | asyncio                   | Task exception was never retrieved
+future: <Task finished name='Task-215' coro=<Connection.run() done, defined at C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 20:42:42 | ERROR    | api.routes.scraper        | Scraping error: 
+2026-05-09 20:43:02 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 20:43:02 | INFO     | scraper.pipeline          | Starting Macy's Beauty Scraping Pipeline
+2026-05-09 20:43:02 | INFO     | scraper.pipeline          | Categories : ['makeup']
+2026-05-09 20:43:02 | INFO     | scraper.pipeline          | Parallelism: 1 categories × 2 pages (concurrent tabs)
+2026-05-09 20:43:02 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 20:43:02 | INFO     | scraper.browser           | Launching Playwright browser (stealth mode) …
+2026-05-09 20:43:02 | ERROR    | asyncio                   | Task exception was never retrieved
+future: <Task finished name='Task-218' coro=<Connection.run() done, defined at C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 20:43:02 | ERROR    | api.routes.scraper        | Scraping error: 
+2026-05-09 20:45:36 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 20:45:36 | INFO     | scraper.pipeline          | Starting Macy's Beauty Scraping Pipeline
+2026-05-09 20:45:36 | INFO     | scraper.pipeline          | Categories : ['makeup']
+2026-05-09 20:45:36 | INFO     | scraper.pipeline          | Parallelism: 1 categories × 2 pages (concurrent tabs)
+2026-05-09 20:45:36 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 20:45:36 | INFO     | scraper.browser           | Launching Playwright browser (stealth mode) …
+2026-05-09 20:45:36 | ERROR    | asyncio                   | Task exception was never retrieved
+future: <Task finished name='Task-221' coro=<Connection.run() done, defined at C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 20:45:36 | ERROR    | api.routes.scraper        | Scraping error: 
+2026-05-09 20:47:07 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 20:47:07 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 20:47:07 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 20:47:07 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 20:47:08 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 20:47:08 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 21:02:36 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:02:39 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:02:45 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:02:45 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:02:46 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:02:47 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:02:47 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:02:48 | INFO     | api.routes.scraper        | Backend: Starting products scraping for fragrance
+2026-05-09 21:02:48 | INFO     | api.routes.scraper        | Backend: Creating ScrapingPipeline instance
+2026-05-09 21:02:48 | INFO     | api.routes.scraper        | Backend: Running pipeline...
+2026-05-09 21:02:48 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 21:02:48 | INFO     | scraper.pipeline          | Starting Macy's Beauty Scraping Pipeline
+2026-05-09 21:02:48 | INFO     | scraper.pipeline          | Categories : ['fragrance']
+2026-05-09 21:02:48 | INFO     | scraper.pipeline          | Parallelism: 1 categories × 2 pages (concurrent tabs)
+2026-05-09 21:02:48 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 21:02:48 | INFO     | scraper.browser           | Launching Playwright browser (stealth mode) …
+2026-05-09 21:02:48 | ERROR    | asyncio                   | Task exception was never retrieved
+future: <Task finished name='Task-45' coro=<Connection.run() done, defined at C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 21:02:48 | ERROR    | api.routes.scraper        | Scraping error: NotImplementedError: 
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\api\routes\scraper.py", line 109, in _run_scraper
+    results = await pipeline.run()
+              ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\scraper\pipeline.py", line 99, in run
+    async with BrowserManager(self.settings) as browser_mgr:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\scraper\browser.py", line 91, in __aenter__
+    self._playwright = await async_playwright().start()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\async_api\_context_manager.py", line 51, in start
+    return await self.__aenter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 21:02:54 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:03:46 | INFO     | api.routes.scraper        | Backend: Starting products scraping for fragrance
+2026-05-09 21:03:46 | INFO     | api.routes.scraper        | Backend: Creating ScrapingPipeline instance
+2026-05-09 21:03:46 | INFO     | api.routes.scraper        | Backend: Running pipeline...
+2026-05-09 21:03:46 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 21:03:46 | INFO     | scraper.pipeline          | Starting Macy's Beauty Scraping Pipeline
+2026-05-09 21:03:46 | INFO     | scraper.pipeline          | Categories : ['fragrance']
+2026-05-09 21:03:46 | INFO     | scraper.pipeline          | Parallelism: 1 categories × 2 pages (concurrent tabs)
+2026-05-09 21:03:46 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 21:03:46 | INFO     | scraper.browser           | Launching Playwright browser (stealth mode) …
+2026-05-09 21:03:46 | ERROR    | asyncio                   | Task exception was never retrieved
+future: <Task finished name='Task-54' coro=<Connection.run() done, defined at C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 21:03:46 | ERROR    | api.routes.scraper        | Scraping error: NotImplementedError: 
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\api\routes\scraper.py", line 109, in _run_scraper
+    results = await pipeline.run()
+              ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\scraper\pipeline.py", line 99, in run
+    async with BrowserManager(self.settings) as browser_mgr:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\scraper\browser.py", line 91, in __aenter__
+    self._playwright = await async_playwright().start()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\async_api\_context_manager.py", line 51, in start
+    return await self.__aenter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 21:06:20 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 21:06:20 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:06:20 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:06:20 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 21:06:22 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 21:06:22 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 21:06:24 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:06:24 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:06:25 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 21:06:25 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:06:25 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:06:25 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 21:06:26 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 21:06:27 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 21:06:29 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:06:29 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:09:03 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:09:03 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:09:03 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:09:06 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:09:16 | INFO     | api.routes.scraper        | 🚀 API: Received start_scraping request for skincare, mode=products
+2026-05-09 21:09:16 | INFO     | api.routes.scraper        | ✅ API: Background task created for skincare
+2026-05-09 21:09:16 | INFO     | api.routes.scraper        | Backend: Starting products scraping for skincare
+2026-05-09 21:09:16 | INFO     | api.routes.scraper        | Backend: Creating ScrapingPipeline instance
+2026-05-09 21:09:16 | INFO     | api.routes.scraper        | Backend: Running pipeline...
+2026-05-09 21:09:16 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 21:09:16 | INFO     | scraper.pipeline          | Starting Macy's Beauty Scraping Pipeline
+2026-05-09 21:09:16 | INFO     | scraper.pipeline          | Categories : ['skincare']
+2026-05-09 21:09:16 | INFO     | scraper.pipeline          | Parallelism: 1 categories × 2 pages (concurrent tabs)
+2026-05-09 21:09:16 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 21:09:16 | INFO     | scraper.browser           | Launching Playwright browser (stealth mode) …
+2026-05-09 21:09:16 | ERROR    | asyncio                   | Task exception was never retrieved
+future: <Task finished name='Task-30' coro=<Connection.run() done, defined at C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 21:09:16 | ERROR    | api.routes.scraper        | Scraping error: NotImplementedError: 
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\api\routes\scraper.py", line 107, in _run_scraper
+    results = await pipeline.run()
+              ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\scraper\pipeline.py", line 99, in run
+    async with BrowserManager(self.settings) as browser_mgr:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\scraper\browser.py", line 91, in __aenter__
+    self._playwright = await async_playwright().start()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\async_api\_context_manager.py", line 51, in start
+    return await self.__aenter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 21:16:00 | INFO     | api.routes.scraper        | 🚀 API: Received start_scraping request for skincare, mode=products
+2026-05-09 21:16:00 | INFO     | api.routes.scraper        | ✅ API: Background task created for skincare
+2026-05-09 21:16:00 | INFO     | api.routes.scraper        | Backend: Starting products scraping for skincare
+2026-05-09 21:16:00 | INFO     | api.routes.scraper        | Backend: Creating ScrapingPipeline instance
+2026-05-09 21:16:00 | INFO     | api.routes.scraper        | Backend: Running pipeline...
+2026-05-09 21:16:00 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 21:16:00 | INFO     | scraper.pipeline          | Starting Macy's Beauty Scraping Pipeline
+2026-05-09 21:16:00 | INFO     | scraper.pipeline          | Categories : ['skincare']
+2026-05-09 21:16:00 | INFO     | scraper.pipeline          | Parallelism: 1 categories × 2 pages (concurrent tabs)
+2026-05-09 21:16:00 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 21:16:00 | INFO     | scraper.browser           | Launching Playwright browser (stealth mode) …
+2026-05-09 21:16:00 | ERROR    | asyncio                   | Task exception was never retrieved
+future: <Task finished name='Task-34' coro=<Connection.run() done, defined at C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 21:16:00 | ERROR    | api.routes.scraper        | Scraping error: NotImplementedError: 
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\api\routes\scraper.py", line 107, in _run_scraper
+    results = await pipeline.run()
+              ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\scraper\pipeline.py", line 99, in run
+    async with BrowserManager(self.settings) as browser_mgr:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\scraper\browser.py", line 91, in __aenter__
+    self._playwright = await async_playwright().start()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\async_api\_context_manager.py", line 51, in start
+    return await self.__aenter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 21:16:07 | INFO     | api.routes.scraper        | 🚀 API: Received start_scraping request for skincare, mode=products
+2026-05-09 21:16:07 | INFO     | api.routes.scraper        | ✅ API: Background task created for skincare
+2026-05-09 21:16:07 | INFO     | api.routes.scraper        | Backend: Starting products scraping for skincare
+2026-05-09 21:16:07 | INFO     | api.routes.scraper        | Backend: Creating ScrapingPipeline instance
+2026-05-09 21:16:07 | INFO     | api.routes.scraper        | Backend: Running pipeline...
+2026-05-09 21:16:07 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 21:16:07 | INFO     | scraper.pipeline          | Starting Macy's Beauty Scraping Pipeline
+2026-05-09 21:16:07 | INFO     | scraper.pipeline          | Categories : ['skincare']
+2026-05-09 21:16:07 | INFO     | scraper.pipeline          | Parallelism: 1 categories × 2 pages (concurrent tabs)
+2026-05-09 21:16:07 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 21:16:07 | INFO     | scraper.browser           | Launching Playwright browser (stealth mode) …
+2026-05-09 21:16:07 | ERROR    | asyncio                   | Task exception was never retrieved
+future: <Task finished name='Task-38' coro=<Connection.run() done, defined at C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 21:16:07 | ERROR    | api.routes.scraper        | Scraping error: NotImplementedError: 
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\api\routes\scraper.py", line 107, in _run_scraper
+    results = await pipeline.run()
+              ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\scraper\pipeline.py", line 99, in run
+    async with BrowserManager(self.settings) as browser_mgr:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\scraper\browser.py", line 91, in __aenter__
+    self._playwright = await async_playwright().start()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\async_api\_context_manager.py", line 51, in start
+    return await self.__aenter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 21:17:23 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:17:23 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:17:23 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 21:17:23 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 21:17:25 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 21:17:25 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 21:17:28 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:17:28 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:17:31 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 21:17:31 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:17:31 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:17:31 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 21:17:33 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 21:17:33 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 21:17:35 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:17:35 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:18:47 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:18:47 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:18:48 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:18:51 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:19:18 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 21:19:18 | INFO     | scraper.pipeline          | Starting Macy's Beauty Scraping Pipeline
+2026-05-09 21:19:18 | INFO     | scraper.pipeline          | Categories : ['skincare']
+2026-05-09 21:19:18 | INFO     | scraper.pipeline          | Parallelism: 1 categories × 2 pages (concurrent tabs)
+2026-05-09 21:19:18 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 21:19:18 | INFO     | scraper.browser           | Launching Playwright browser (stealth mode) …
+2026-05-09 21:19:18 | ERROR    | asyncio                   | Task exception was never retrieved
+future: <Task finished name='Task-62' coro=<Connection.run() done, defined at C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 21:19:18 | ERROR    | api.routes.scraper        | Scraping error: NotImplementedError: 
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\api\routes\scraper.py", line 111, in _run_scraper
+    results = await pipeline.run()
+              ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\scraper\pipeline.py", line 99, in run
+    async with BrowserManager(self.settings) as browser_mgr:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\scraper\browser.py", line 91, in __aenter__
+    self._playwright = await async_playwright().start()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\async_api\_context_manager.py", line 51, in start
+    return await self.__aenter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 21:20:18 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 21:20:18 | INFO     | scraper.pipeline          | Starting Macy's Beauty Scraping Pipeline
+2026-05-09 21:20:18 | INFO     | scraper.pipeline          | Categories : ['skincare']
+2026-05-09 21:20:18 | INFO     | scraper.pipeline          | Parallelism: 1 categories × 2 pages (concurrent tabs)
+2026-05-09 21:20:18 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 21:20:18 | INFO     | scraper.browser           | Launching Playwright browser (stealth mode) …
+2026-05-09 21:20:18 | ERROR    | asyncio                   | Task exception was never retrieved
+future: <Task finished name='Task-66' coro=<Connection.run() done, defined at C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 21:20:18 | ERROR    | api.routes.scraper        | Scraping error: NotImplementedError: 
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\api\routes\scraper.py", line 111, in _run_scraper
+    results = await pipeline.run()
+              ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\scraper\pipeline.py", line 99, in run
+    async with BrowserManager(self.settings) as browser_mgr:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\scraper\browser.py", line 91, in __aenter__
+    self._playwright = await async_playwright().start()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\async_api\_context_manager.py", line 51, in start
+    return await self.__aenter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 21:33:15 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 21:40:48 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 21:41:26 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:41:26 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:41:27 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:41:30 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:41:32 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:41:32 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:41:37 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:41:40 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:42:05 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 21:42:05 | INFO     | scraper.pipeline          | Starting Macy's Beauty Scraping Pipeline
+2026-05-09 21:42:05 | INFO     | scraper.pipeline          | Categories : ['skincare']
+2026-05-09 21:42:05 | INFO     | scraper.pipeline          | Parallelism: 1 categories × 2 pages (concurrent tabs)
+2026-05-09 21:42:05 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 21:42:05 | INFO     | scraper.browser           | Launching Playwright browser (stealth mode) …
+2026-05-09 21:42:05 | ERROR    | asyncio                   | Task exception was never retrieved
+future: <Task finished name='Task-110' coro=<Connection.run() done, defined at C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 21:42:05 | ERROR    | api.routes.scraper        | Scraping error: NotImplementedError: 
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\api\routes\scraper.py", line 111, in _run_scraper
+    results = await pipeline.run()
+              ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\scraper\pipeline.py", line 99, in run
+    async with BrowserManager(self.settings) as browser_mgr:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\scraper\browser.py", line 91, in __aenter__
+    self._playwright = await async_playwright().start()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\async_api\_context_manager.py", line 51, in start
+    return await self.__aenter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 21:46:32 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:46:32 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:46:32 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 21:46:32 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 21:46:34 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 21:46:34 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 21:46:37 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:46:37 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:49:02 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:49:02 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:49:28 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:49:32 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:49:32 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:49:32 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:49:39 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:49:39 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:51:08 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 21:51:19 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 21:51:20 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:51:20 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:52:33 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:52:33 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:53:14 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:53:14 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:53:14 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:53:17 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 21:53:18 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:53:21 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 21:53:28 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 21:53:28 | INFO     | scraper.pipeline          | Starting Macy's Beauty Scraping Pipeline
+2026-05-09 21:53:28 | INFO     | scraper.pipeline          | Categories : ['makeup']
+2026-05-09 21:53:28 | INFO     | scraper.pipeline          | Parallelism: 1 categories × 2 pages (concurrent tabs)
+2026-05-09 21:53:28 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 21:53:28 | INFO     | scraper.browser           | Launching Playwright browser (stealth mode) …
+2026-05-09 21:53:28 | ERROR    | asyncio                   | Task exception was never retrieved
+future: <Task finished name='Task-180' coro=<Connection.run() done, defined at C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 21:53:28 | ERROR    | api.routes.scraper        | Scraping error: NotImplementedError: 
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\api\routes\scraper.py", line 111, in _run_scraper
+    results = await pipeline.run()
+              ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\scraper\pipeline.py", line 99, in run
+    async with BrowserManager(self.settings) as browser_mgr:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\scraper\browser.py", line 91, in __aenter__
+    self._playwright = await async_playwright().start()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\async_api\_context_manager.py", line 51, in start
+    return await self.__aenter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 22:04:09 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 22:04:09 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 22:11:20 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 22:11:24 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 22:11:35 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 22:11:35 | INFO     | scraper.pipeline          | Starting Macy's Beauty Scraping Pipeline
+2026-05-09 22:11:35 | INFO     | scraper.pipeline          | Categories : ['haircare']
+2026-05-09 22:11:35 | INFO     | scraper.pipeline          | Parallelism: 1 categories × 2 pages (concurrent tabs)
+2026-05-09 22:11:35 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 22:11:35 | INFO     | scraper.browser           | Launching Playwright browser (stealth mode) …
+2026-05-09 22:11:35 | ERROR    | asyncio                   | Task exception was never retrieved
+future: <Task finished name='Task-220' coro=<Connection.run() done, defined at C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 22:11:35 | ERROR    | api.routes.scraper        | Scraping error: NotImplementedError: 
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\api\routes\scraper.py", line 111, in _run_scraper
+    results = await pipeline.run()
+              ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\scraper\pipeline.py", line 99, in run
+    async with BrowserManager(self.settings) as browser_mgr:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\scraper\browser.py", line 91, in __aenter__
+    self._playwright = await async_playwright().start()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\async_api\_context_manager.py", line 51, in start
+    return await self.__aenter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 22:14:38 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 22:14:38 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 22:14:38 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 22:14:38 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 22:14:40 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 22:14:40 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 22:14:42 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 22:14:42 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 22:22:55 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 22:22:55 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 22:45:18 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 22:45:18 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 22:46:23 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 22:46:30 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 22:51:50 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 22:51:50 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 22:51:50 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 22:51:53 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 22:51:56 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 22:51:56 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 22:52:02 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 22:52:05 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 22:52:15 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 22:52:15 | INFO     | scraper.pipeline          | Starting Macy's Beauty Scraping Pipeline
+2026-05-09 22:52:15 | INFO     | scraper.pipeline          | Categories : ['makeup']
+2026-05-09 22:52:15 | INFO     | scraper.pipeline          | Parallelism: 1 categories × 2 pages (concurrent tabs)
+2026-05-09 22:52:15 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 22:52:15 | INFO     | scraper.browser           | Launching Playwright browser (stealth mode) …
+2026-05-09 22:52:15 | ERROR    | asyncio                   | Task exception was never retrieved
+future: <Task finished name='Task-54' coro=<Connection.run() done, defined at C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 22:52:15 | ERROR    | api.routes.scraper        | Scraping error: NotImplementedError: 
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\api\routes\scraper.py", line 111, in _run_scraper
+    results = await pipeline.run()
+              ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\scraper\pipeline.py", line 99, in run
+    async with BrowserManager(self.settings) as browser_mgr:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\scraper\browser.py", line 91, in __aenter__
+    self._playwright = await async_playwright().start()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\async_api\_context_manager.py", line 51, in start
+    return await self.__aenter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 22:53:05 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 22:53:05 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 22:53:26 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 22:53:29 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 22:53:59 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 22:53:59 | INFO     | scraper.pipeline          | Starting Macy's Beauty Scraping Pipeline
+2026-05-09 22:53:59 | INFO     | scraper.pipeline          | Categories : ['fragrance']
+2026-05-09 22:53:59 | INFO     | scraper.pipeline          | Parallelism: 1 categories × 2 pages (concurrent tabs)
+2026-05-09 22:53:59 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 22:53:59 | INFO     | scraper.browser           | Launching Playwright browser (stealth mode) …
+2026-05-09 22:53:59 | ERROR    | asyncio                   | Task exception was never retrieved
+future: <Task finished name='Task-136' coro=<Connection.run() done, defined at C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 22:53:59 | ERROR    | api.routes.scraper        | Scraping error: NotImplementedError: 
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\api\routes\scraper.py", line 111, in _run_scraper
+    results = await pipeline.run()
+              ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\scraper\pipeline.py", line 99, in run
+    async with BrowserManager(self.settings) as browser_mgr:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\scraper\browser.py", line 91, in __aenter__
+    self._playwright = await async_playwright().start()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\async_api\_context_manager.py", line 51, in start
+    return await self.__aenter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 22:58:05 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 22:58:05 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 22:58:05 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 22:58:05 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 22:58:06 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 22:58:06 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 22:58:08 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 22:58:08 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 22:58:09 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 22:58:09 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 22:58:13 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 22:58:13 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 22:58:14 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 22:58:14 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 22:58:16 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 22:58:16 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 22:58:17 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 22:58:17 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 22:58:19 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 22:58:20 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 22:58:20 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 22:58:20 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 22:58:23 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 22:58:23 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 22:58:24 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 22:58:24 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 23:00:24 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 23:01:24 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 23:04:35 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:04:38 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:04:38 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:04:40 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:04:40 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:04:40 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:04:50 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:04:50 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:04:50 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:04:53 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:05:24 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:05:24 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:07:08 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:07:08 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:07:08 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:07:11 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:07:49 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:07:49 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:07:49 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:07:52 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:07:52 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:07:52 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:08:16 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 23:08:16 | INFO     | scraper.pipeline          | Starting Macy's Beauty Scraping Pipeline
+2026-05-09 23:08:16 | INFO     | scraper.pipeline          | Categories : ['makeup']
+2026-05-09 23:08:16 | INFO     | scraper.pipeline          | Parallelism: 1 categories × 2 pages (concurrent tabs)
+2026-05-09 23:08:16 | INFO     | scraper.pipeline          | ============================================================
+2026-05-09 23:08:16 | INFO     | scraper.browser           | Launching Playwright browser (stealth mode) …
+2026-05-09 23:08:16 | ERROR    | asyncio                   | Task exception was never retrieved
+future: <Task finished name='Task-246' coro=<Connection.run() done, defined at C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 23:08:16 | ERROR    | api.routes.scraper        | Scraping error: NotImplementedError: 
+Traceback (most recent call last):
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\api\routes\scraper.py", line 111, in _run_scraper
+    results = await pipeline.run()
+              ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\scraper\pipeline.py", line 99, in run
+    async with BrowserManager(self.settings) as browser_mgr:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\scraper\browser.py", line 91, in __aenter__
+    self._playwright = await async_playwright().start()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\async_api\_context_manager.py", line 51, in start
+    return await self.__aenter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\Desktop\PurplesAI\Macys2.0\Macys_Scraper\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\subprocess.py", line 224, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 1756, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ZIad\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 528, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-05-09 23:13:26 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 23:13:53 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:13:53 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:13:53 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:13:56 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:14:01 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:14:02 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:14:02 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:14:03 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:14:04 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:14:06 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:14:09 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:14:09 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:14:09 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:14:10 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:14:13 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:14:18 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:14:18 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:14:22 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:14:22 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:14:22 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:14:24 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:14:24 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:14:24 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:14:24 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:14:24 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:14:24 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:14:27 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:14:28 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:16:11 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 23:16:58 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 23:16:58 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 23:22:22 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 23:22:22 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 23:31:26 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 23:31:33 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:31:36 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:32:11 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:32:11 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:32:11 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:32:14 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:32:18 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:32:18 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:32:18 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:32:18 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:32:18 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:32:18 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:32:18 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:32:18 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:32:18 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:32:21 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:32:21 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:32:22 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:32:22 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:32:22 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:32:22 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:32:22 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:32:22 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:32:25 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:32:51 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:32:53 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:32:54 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:32:56 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:35:05 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 23:35:06 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:35:06 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:35:08 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:35:08 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:35:24 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:35:24 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:35:24 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:35:24 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:35:24 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...
+2026-05-09 23:35:25 | INFO     | api.app                   | 🚀 FastAPI Server starting...
+2026-05-09 23:35:27 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:35:27 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:35:27 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:35:31 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:35:33 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:35:33 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:35:33 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:35:34 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:35:36 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:39:23 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:39:23 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:39:23 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:39:24 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:39:24 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:39:24 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:39:24 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:39:24 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:39:24 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:39:24 | INFO     | api.app                   | Client connected to WebSocket
+2026-05-09 23:39:24 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:39:24 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:39:24 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:39:24 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:39:24 | INFO     | api.app                   | Client disconnected from WebSocket
+2026-05-09 23:39:24 | INFO     | api.app                   | 🛑 FastAPI Server shutting down...

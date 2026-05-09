@@ -148,3 +148,81 @@ class DataExporter:
         logger.info("Reviews CSV saved: %s", filepath)
         return filepath
 
+    # ----------------------------------------------------------
+    # Export processed URLs (successfully scraped)
+    # ----------------------------------------------------------
+    def export_processed_urls(
+        self,
+        category: str,
+        urls: List[str],
+    ) -> str:
+        """
+        Write successfully processed product URLs to <category>_processed_urls.csv.
+        One URL per row.
+        Returns the absolute path of the written file.
+        """
+        filename = f"{category.lower()}_processed_urls.csv"
+        filepath = os.path.join(self.output_dir, filename)
+
+        logger.info("Writing %d processed URLs -> %s", len(urls), filepath)
+
+        with open(filepath, "w", newline="", encoding="utf-8") as fh:
+            writer = csv.writer(fh)
+            writer.writerow(["url"])  # Header
+            for url in urls:
+                writer.writerow([url])
+
+        logger.info("Processed URLs CSV saved: %s", filepath)
+        return filepath
+
+    # ----------------------------------------------------------
+    # Export failed URLs (to be re-scraped later)
+    # ----------------------------------------------------------
+    def export_failed_urls(
+        self,
+        category: str,
+        urls: List[str],
+    ) -> str:
+        """
+        Write failed product URLs to <category>_failed_urls.csv.
+        One URL per row, to be re-scraped in a future run.
+        Returns the absolute path of the written file.
+        """
+        filename = f"{category.lower()}_failed_urls.csv"
+        filepath = os.path.join(self.output_dir, filename)
+
+        logger.info("Writing %d failed URLs -> %s", len(urls), filepath)
+
+        with open(filepath, "w", newline="", encoding="utf-8") as fh:
+            writer = csv.writer(fh)
+            writer.writerow(["url"])  # Header
+            for url in urls:
+                writer.writerow([url])
+
+        logger.info("Failed URLs CSV saved: %s", filepath)
+        return filepath
+
+    # ----------------------------------------------------------
+    # Load URLs from CSV (for resume operations)
+    # ----------------------------------------------------------
+    def load_urls_from_csv(self, filepath: str) -> List[str]:
+        """
+        Read URLs from a CSV file (e.g., failed URLs or processed URLs).
+        Expected format: first column is 'url'.
+        Returns list of URLs.
+        """
+        urls = []
+        if not os.path.exists(filepath):
+            logger.warning("URLs CSV not found: %s", filepath)
+            return urls
+
+        with open(filepath, "r", encoding="utf-8") as fh:
+            reader = csv.DictReader(fh)
+            for row in reader:
+                url = row.get("url", "").strip()
+                if url:
+                    urls.append(url)
+
+        logger.info("Loaded %d URLs from %s", len(urls), filepath)
+        return urls
+

@@ -242,11 +242,22 @@ class ScrapingPipeline:
                         display, len(all_products), original,
                     )
 
-                # ── Step 6: Export products to CSV (no reviews) ─
+                # ── Step 6: Export products + track URLs ────────
                 self.exporter.export_products(category, all_products)
                 logger.info(
                     "[%s] Exported %d products.", display, len(all_products)
                 )
+
+                # Extract successfully scraped product URLs
+                processed_urls = [
+                    product.get("url") for product in all_products
+                    if product.get("url")
+                ]
+                if processed_urls:
+                    self.exporter.export_processed_urls(category, processed_urls)
+                    logger.info(
+                        "[%s] Saved %d processed URLs.", display, len(processed_urls)
+                    )
 
             except Exception as exc:
                 logger.error("[%s] Error during scraping: %s", display, exc)
